@@ -161,7 +161,7 @@
             <span id="header-rank-badge" class="font-pixel text-[10px] px-1.5 py-0.2 rounded bg-amber-500/20 text-amber-300 border border-amber-400/40 shrink-0">見習い剣士</span>
           </div>
           <div class="flex items-center gap-1.5 mt-0.5 text-[10px]">
-            <span id="header-title-text" class="text-cyan-300 font-bold truncate">立命館慶祥トップ志望</span>
+            <span id="header-title-text" class="text-cyan-300 font-bold truncate">めざせ！トップ志望</span>
             <span class="text-slate-600">|</span>
             <span id="streak-badge" class="text-amber-300 font-bold shrink-0">🔥1日</span>
           </div>
@@ -354,7 +354,7 @@
     <div class="shrine-frame w-full max-w-xl rounded-3xl p-5 sm:p-6 flex flex-col gap-4 border-amber-500/50 my-auto">
       <div class="text-center">
         <span class="inline-block font-pixel text-xs font-bold px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/40 mb-2">
-          RITSUMEIKAN KEISHO TOP LEVEL // 600 QUESTIONS & 150 SPIRITS
+          MEZASE! TOP LEVEL // 600 QUESTIONS & 150 SPIRITS
         </span>
         <h2 class="font-pixel text-xl sm:text-2xl font-bold text-white">最初の相棒（御三家）を選べ！</h2>
         <p class="text-xs text-slate-300 mt-1">
@@ -668,7 +668,7 @@
         <div role="button" tabindex="0" onclick="startDungeon('light_sanctuary')" class="cursor-pointer rounded-2xl bg-gradient-to-r from-indigo-950/90 via-purple-950/80 to-slate-900 border-2 border-yellow-400/60 hover:border-yellow-300 p-3.5 flex items-center justify-between gap-3 transition">
           <div>
             <div class="flex items-center gap-2">
-              <span class="font-pixel text-sm sm:text-base font-bold text-yellow-200">👑 万象の神殿（立命館慶祥トップ級）</span>
+              <span class="font-pixel text-sm sm:text-base font-bold text-yellow-200">👑 万象の神殿（めざせ！トップ級）</span>
               <span class="text-[10px] px-2 py-0.5 rounded bg-yellow-400/20 text-yellow-200 font-bold">推奨Lv.50〜</span>
             </div>
             <p class="text-[11px] text-slate-300 mt-1">ギミック：<strong>【全ギミック複合】</strong>最難関問題＆制限時間8秒！</p>
@@ -812,7 +812,7 @@
         <div>
           <label class="font-bold text-slate-300 block mb-1">通り名（称号）</label>
           <select id="prof-input-title" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-2.5 text-amber-200 font-bold">
-            <option value="立命館慶祥トップ志望">立命館慶祥トップ志望</option>
+            <option value="めざせ！トップ志望">めざせ！トップ志望</option>
             <option value="最難関漢字の挑戦者">最難関漢字の挑戦者</option>
             <option value="四字熟語マスター">四字熟語マスター</option>
             <option value="百戦錬磨の精霊使い">百戦錬磨の精霊使い</option>
@@ -2445,7 +2445,7 @@
       { minPt: 0,    name: '見習い剣士' },
       { minPt: 150,  name: '熟練の学徒' },
       { minPt: 400,  name: '漢字の達人' },
-      { minPt: 800,  name: '慶祥特待師範' },
+      { minPt: 800,  name: '特待師範' },
       { minPt: 1500, name: '森羅の覇王' },
       { minPt: 3000, name: '伝説の漢字神' }
     ];
@@ -2460,7 +2460,7 @@
     const initialSave = {
       started: false,
       playerName: '漢字ハンター',
-      playerTitle: '立命館慶祥トップ志望',
+      playerTitle: 'めざせ！トップ志望',
       playerAvatar: '龍',
       rankPoints: 0,
       dungeonClears: 0,
@@ -2644,7 +2644,7 @@
         : '★ 最高ランク『伝説の漢字神』達成！ ★';
 
       document.getElementById('prof-input-name').value = save.playerName || '漢字ハンター';
-      document.getElementById('prof-input-title').value = save.playerTitle || '立命館慶祥トップ志望';
+      document.getElementById('prof-input-title').value = save.playerTitle || 'めざせ！トップ志望';
       selectedAvatarTemp = save.playerAvatar || '龍';
 
       const grid = document.getElementById('prof-avatar-grid');
@@ -2758,7 +2758,7 @@
       document.getElementById('header-avatar').textContent = save.playerAvatar || '龍';
       document.getElementById('header-player-name').textContent = save.playerName || '漢字ハンター';
       document.getElementById('header-rank-badge').textContent = rankInfo.current.name;
-      document.getElementById('header-title-text').textContent = save.playerTitle || '立命館慶祥トップ志望';
+      document.getElementById('header-title-text').textContent = save.playerTitle || 'めざせ！トップ志望';
 
       document.getElementById('hud-dex-no').textContent = monster.dexStr;
       document.getElementById('hud-name').textContent = monster.name;
@@ -2984,7 +2984,7 @@
       if (mode === 'reading') {
         iconEl.textContent = '📖';
         titleEl.textContent = '難関読み特訓（10問ドリル）';
-        subEl.textContent = '立命館慶祥トップ合格レベルの難読・訓読み10問！';
+        subEl.textContent = 'めざせ！トップ合格レベルの難読・訓読み10問！';
         tagEl.textContent = '最難関中学受験・難関読み';
         tagEl.className = 'inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/30 mb-2';
       } else if (mode === 'combo') {
